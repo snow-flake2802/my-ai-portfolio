@@ -1,1 +1,2 @@
-# my-ai-portfolio
+# Name: Harini S
+# Department: CSE

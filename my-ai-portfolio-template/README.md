@@ -1,11 +1,11 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Harini S
 **Course:** Generative AI Module
-**Batch / Year:** 
+**Batch / Year:**  2028-CP-A-PY-TI08
 
 ## About me
-Write 2 to 3 lines about yourself.
+I'm Harini, a computer science engineering student passionate about software development, problem solving and emerging AI technologies. I believe in continuous growth, learning through experiences, and turning ideas into meaningful work.
 
 ## Skills I learned
 - 
